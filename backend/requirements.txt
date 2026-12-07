@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+playwright
+beautifulsoup4
+lxml
+httpx
+python-multipart
+pytest
+pytest-asyncio
